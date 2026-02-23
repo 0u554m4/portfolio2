@@ -45,7 +45,7 @@ const Cybersecurity = () => {
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                         {/* Certifications & Skills */}
                         <div className="space-y-6">
-                            <h2 className="text-xl font-semibold border-b border-green-500/30 pb-2">> SEC_CLEARANCE_LEVEL</h2>
+                            <h2 className="text-xl font-semibold border-b border-green-500/30 pb-2"> SEC_CLEARANCE_LEVEL</h2>
 
                             <ul className="space-y-4">
                                 <li className="flex items-start space-x-3">
@@ -62,12 +62,19 @@ const Cybersecurity = () => {
                                         <span className="text-green-600 text-sm">Penetration testing, vulnerability assessment</span>
                                     </div>
                                 </li>
+                                <li className="flex items-start space-x-3">
+                                    <span className="text-green-500 mt-1">[*]</span>
+                                    <div>
+                                        <strong className="block text-green-300">Cisco CCNA 1 & 2</strong>
+                                        <span className="text-green-600 text-sm">Routing, Switching, Network Fundamentals</span>
+                                    </div>
+                                </li>
                             </ul>
                         </div>
 
                         {/* Toolkit */}
                         <div className="space-y-6">
-                            <h2 className="text-xl font-semibold border-b border-green-500/30 pb-2">> ARSENAL_MODULES</h2>
+                            <h2 className="text-xl font-semibold border-b border-green-500/30 pb-2"> ARSENAL_MODULES</h2>
 
                             <div className="grid grid-cols-2 gap-4">
                                 <div className="border border-green-500/20 bg-green-950/20 p-4 rounded flex flex-col items-center justify-center space-y-2 hover:bg-green-900/40 transition-colors">
@@ -93,11 +100,23 @@ const Cybersecurity = () => {
                         </div>
                     </div>
 
+                    {/* Operating Systems */}
+                    <div className="mt-8 space-y-6">
+                        <h2 className="text-xl font-semibold border-b border-green-500/30 pb-2"> OPERATING_SYSTEMS</h2>
+                        <div className="flex flex-wrap gap-3">
+                            {['Windows', 'Linux', 'Ubuntu', 'Debian', 'Linux Mint', 'Kali Linux', 'Parrot OS', 'Arch Linux', 'Manjaro', 'Ubuntu Server', 'Debian Server'].map(os => (
+                                <span key={os} className="px-3 py-1.5 bg-green-900/20 border border-green-500/30 rounded text-green-400 text-sm hover:bg-green-800/40 transition-colors cursor-default">
+                                    &gt; {os}
+                                </span>
+                            ))}
+                        </div>
+                    </div>
+
                     <div className="mt-8 p-4 bg-green-950/30 border-l-4 border-green-500 font-mono text-sm leading-relaxed text-green-400/80">
-                        <p>> initializing intrusion_detection_system...</p>
-                        <p>> [OK] packets_sniffed: 45,912</p>
-                        <p>> [OK] vulnerabilities_patched: TRUE</p>
-                        <p className="animate-pulse">> waiting_for_input_</p>
+                        <p> initializing intrusion_detection_system...</p>
+                        <p> [OK] packets_sniffed: 45,912</p>
+                        <p> [OK] vulnerabilities_patched: TRUE</p>
+                        <p className="animate-pulse"> waiting_for_input_</p>
                     </div>
                 </div>
             </div>

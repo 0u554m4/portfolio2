@@ -2,36 +2,47 @@ import React from 'react';
 import { Monitor, Cpu, Code, Package } from 'lucide-react';
 
 const DesktopDev = () => {
+    // const projects = [
+    //     {
+    //         title: 'Electron App Studio',
+    //         description: 'A cross-platform desktop application built with Electron, React, and Node.js for managing creative assets.',
+    //         icon: Monitor,
+    //         tech: ['Electron', 'React', 'Tailwind'],
+    //         color: 'bg-blue-500/10 text-blue-400 border-blue-500/30'
+    //     },
+    //     {
+    //         title: 'Python Data Analyzer',
+    //         description: 'High-performance local data processing tool using Python, Pandas, and PyQt5 for the UI.',
+    //         icon: Cpu,
+    //         tech: ['Python', 'PyQt5', 'Pandas'],
+    //         color: 'bg-yellow-500/10 text-yellow-500 border-yellow-500/30'
+    //     },
+    //     {
+    //         title: 'C++ Game Engine',
+    //         description: 'Custom 2D rendering engine built from scratch using C++ and OpenGL for maximum performance.',
+    //         icon: GamepadIcon, // Will define inline
+    //         tech: ['C++', 'OpenGL', 'CMake'],
+    //         color: 'bg-purple-500/10 text-purple-400 border-purple-500/30'
+    //     },
+    //     {
+    //         title: 'Rust CLI Tools',
+    //         description: 'Blazing fast command-line utilities for system administration built with Rust.',
+    //         icon: Code,
+    //         tech: ['Rust', 'Cargo', 'CLI'],
+    //         color: 'bg-orange-500/10 text-orange-400 border-orange-500/30'
+    //     }
+    // ];
+
+
     const projects = [
-        {
-            title: 'Electron App Studio',
-            description: 'A cross-platform desktop application built with Electron, React, and Node.js for managing creative assets.',
-            icon: Monitor,
-            tech: ['Electron', 'React', 'Tailwind'],
-            color: 'bg-blue-500/10 text-blue-400 border-blue-500/30'
-        },
-        {
-            title: 'Python Data Analyzer',
-            description: 'High-performance local data processing tool using Python, Pandas, and PyQt5 for the UI.',
-            icon: Cpu,
-            tech: ['Python', 'PyQt5', 'Pandas'],
-            color: 'bg-yellow-500/10 text-yellow-500 border-yellow-500/30'
-        },
-        {
-            title: 'C++ Game Engine',
-            description: 'Custom 2D rendering engine built from scratch using C++ and OpenGL for maximum performance.',
-            icon: GamepadIcon, // Will define inline
-            tech: ['C++', 'OpenGL', 'CMake'],
-            color: 'bg-purple-500/10 text-purple-400 border-purple-500/30'
-        },
-        {
-            title: 'Rust CLI Tools',
-            description: 'Blazing fast command-line utilities for system administration built with Rust.',
-            icon: Code,
-            tech: ['Rust', 'Cargo', 'CLI'],
-            color: 'bg-orange-500/10 text-orange-400 border-orange-500/30'
-        }
-    ];
+    {
+        title: 'Desktop Development',
+        description: 'Strong knowledge of desktop and system-level programming with experience in compiled and cross-platform technologies.',
+        icon: Monitor,
+        tech: ['C', 'C++', 'Java', 'Python', 'Electron'],
+        color: 'bg-blue-500/10 text-blue-400 border-blue-500/30'
+    }
+];
 
     return (
         <div className="p-8 h-full bg-[#1e1e1e] overflow-y-auto">

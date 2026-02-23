@@ -8,11 +8,15 @@ import MobileDev from './apps/MobileDev';
 import DesktopDev from './apps/DesktopDev';
 import Cybersecurity from './apps/Cybersecurity';
 import Terminal from './apps/Terminal';
+import OperatingSystems from './apps/OperatingSystems';
+import Networking from './apps/Networking';
 
 const DOCK_APPS = [
     { id: 'web', title: 'Web Development', icon: Code, component: WebDev, color: 'text-blue-400', bg: 'bg-blue-500/10' },
     { id: 'mobile', title: 'Mobile Development', icon: Smartphone, component: MobileDev, color: 'text-green-400', bg: 'bg-green-500/10' },
     { id: 'desktop', title: 'Desktop Apps', icon: Monitor, component: DesktopDev, color: 'text-purple-400', bg: 'bg-purple-500/10' },
+    { id: 'os', title: 'Operating Systems', icon: TerminalIcon, component: OperatingSystems, color: 'text-orange-400', bg: 'bg-orange-500/10' },
+    { id: 'network', title: 'Networking', icon: Shield, component: Networking, color: 'text-cyan-400', bg: 'bg-cyan-500/10' },
     { id: 'cyber', title: 'Cybersecurity', icon: Shield, component: Cybersecurity, color: 'text-red-400', bg: 'bg-red-500/10' },
     { id: 'terminal', title: 'Terminal', icon: TerminalIcon, component: Terminal, color: 'text-white', bg: 'bg-white/10' },
 ];

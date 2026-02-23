@@ -3,14 +3,27 @@ import { Layers, Server, Database, Code2, Cpu, Globe } from 'lucide-react';
 
 const WebDev = () => {
     const technologies = [
-        { name: 'React', icon: Code2, color: 'text-blue-400' },
-        { name: 'Node.js', icon: Server, color: 'text-green-500' },
-        { name: 'Next.js', icon: Globe, color: 'text-white' },
-        { name: 'TypeScript', icon: Code2, color: 'text-blue-500' },
-        { name: 'Tailwind CSS', icon: Layers, color: 'text-cyan-400' },
-        { name: 'MongoDB', icon: Database, color: 'text-green-600' },
-        { name: 'PostgreSQL', icon: Database, color: 'text-blue-300' },
-        { name: 'GraphQL', icon: Cpu, color: 'text-pink-500' },
+        // { name: 'Node.js', icon: Server, color: 'text-green-500' },
+        // { name: 'Next.js', icon: Globe, color: 'text-white' },
+        // { name: 'TypeScript', icon: Code2, color: 'text-blue-500' },
+        // { name: 'MongoDB', icon: Database, color: 'text-green-600' },
+        // { name: 'PostgreSQL', icon: Database, color: 'text-blue-300' },
+        // { name: 'GraphQL', icon: Cpu, color: 'text-pink-500' },
+
+    { name: 'HTML', icon: Code2, color: 'text-orange-500' },
+    { name: 'CSS', icon: Code2, color: 'text-blue-500' },
+    { name: 'JavaScript', icon: Code2, color: 'text-yellow-400' },
+    { name: 'Bootstrap', icon: Layers, color: 'text-purple-600' },
+    { name: 'Tailwind CSS', icon: Layers, color: 'text-cyan-400' },
+
+    { name: 'React', icon: Code2, color: 'text-blue-400' },
+
+    { name: 'PHP', icon: Server, color: 'text-indigo-400' },
+    { name: 'Laravel', icon: Server, color: 'text-red-500' },
+    { name: 'Java EE', icon: Cpu, color: 'text-red-400' },
+    { name: 'MySQL', icon: Database, color: 'text-blue-600' },
+    { name: 'Firebase', icon: Database, color: 'text-yellow-500' },
+
     ];
 
     return (
