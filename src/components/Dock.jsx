@@ -25,8 +25,8 @@ const Dock = () => {
     };
 
     return (
-        <div className="fixed bottom-0 md:top-7 md:bottom-0 left-0 right-0 md:right-auto h-16 md:h-auto w-full md:w-16 bg-black/60 flex flex-row md:flex-col items-center px-4 md:px-0 md:py-4 z-40 backdrop-blur-md shadow-xl border-t md:border-t-0 md:border-r border-white/10">
-            <div className="flex-1 flex flex-row md:flex-col items-center space-x-2 md:space-x-0 md:space-y-4 w-full overflow-x-auto overflow-y-hidden md:overflow-visible">
+        <div className="fixed left-0 top-7 bottom-0 w-12 sm:w-16 bg-black/60 flex flex-col items-center py-4 z-40 backdrop-blur-md shadow-xl border-r border-white/10">
+            <div className="flex-1 flex flex-col items-center space-y-2 sm:space-y-4 w-full">
                 {DOCK_APPS.map((app) => {
                     const isOpen = windows.some((w) => w.id === app.id);
                     const Icon = app.icon;
@@ -38,11 +38,11 @@ const Dock = () => {
                         >
                             <button
                                 onClick={() => handleAppClick(app)}
-                                className={`relative w-12 h-12 rounded-xl flex items-center justify-center transition-all duration-200 hover:bg-white/10 ${isOpen ? 'bg-white/5' : ''
+                                className={`relative w-10 h-10 sm:w-12 sm:h-12 rounded-xl flex items-center justify-center transition-all duration-200 hover:bg-white/10 ${isOpen ? 'bg-white/5' : ''
                                     } ${app.bg} hover:shadow-lg`}
                                 title={app.title}
                             >
-                                <Icon size={24} className={`${app.color} drop-shadow-md`} />
+                                <Icon size={20} className={`${app.color} drop-shadow-md sm:w-6 sm:h-6`} />
                             </button>
 
                             {/* Open Indicator Dot */}
@@ -60,12 +60,12 @@ const Dock = () => {
             </div>
 
             {/* App Drawer Icon (Show Applications) */}
-            <div className="md:mt-auto md:pt-4 ml-auto md:ml-0 relative group md:w-full flex justify-center flex-shrink-0">
+            <div className="mt-auto pt-4 relative group w-full flex justify-center flex-shrink-0">
                 <button
                     className="w-10 h-10 rounded-full flex items-center justify-center hover:bg-white/10 transition-colors"
                     title="Show Applications"
                 >
-                    <Grip size={24} className="text-white opacity-80" />
+                    <Grip size={20} className="text-white opacity-80 sm:w-6 sm:h-6" />
                 </button>
             </div>
         </div>

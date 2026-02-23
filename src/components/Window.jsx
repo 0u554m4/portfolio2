@@ -29,7 +29,6 @@ const Window = ({ window: appWindow }) => {
     return (
         <motion.div
             drag={!isMaximized && !isMobile}
-            dragConstraints={{ left: 0, top: 28, right: window.innerWidth - 800, bottom: window.innerHeight - 600 }}
             dragElastic={0}
             dragMomentum={false}
             initial="initial"
@@ -39,8 +38,8 @@ const Window = ({ window: appWindow }) => {
             transition={{ duration: 0.2 }}
             onPointerDown={() => focusWindow(id)}
             className={`absolute flex flex-col overflow-hidden bg-[#2D2D2D] md:rounded-lg shadow-2xl border border-white/10 ${isMaximized
-                ? 'top-7 left-0 md:left-16 right-0 bottom-16 md:bottom-0 w-auto h-auto rounded-none'
-                : 'top-7 md:top-20 left-0 md:left-40 right-0 md:right-auto bottom-16 md:bottom-auto w-auto md:w-[800px] h-auto md:h-[600px] max-w-[calc(100vw)] md:max-w-[calc(100vw-5rem)] max-h-[calc(100vh)] md:max-h-[calc(100vh-3rem)] rounded-none md:rounded-lg'
+                ? 'top-7 left-12 sm:left-16 right-0 bottom-0 w-auto h-auto rounded-none'
+                : 'top-7 md:top-20 left-12 sm:left-16 md:left-40 right-0 md:right-auto bottom-0 md:bottom-auto w-auto md:w-[800px] h-[calc(100vh-1.75rem)] md:h-[600px] max-w-[calc(100vw-3rem)] sm:max-w-[calc(100vw-4rem)] md:max-w-[calc(100vw-5rem)] max-h-[calc(100vh-1.75rem)] md:max-h-[calc(100vh-3rem)] rounded-none md:rounded-lg'
                 }`}
             style={{ zIndex }}
         >
