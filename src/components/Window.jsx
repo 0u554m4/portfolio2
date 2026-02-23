@@ -2,13 +2,13 @@ import React, { useRef } from 'react';
 import { motion } from 'framer-motion';
 import { useWindowManager } from '../contexts/WindowManagerContext';
 
-const Window = ({ window }) => {
+const Window = ({ window: appWindow }) => {
     const { closeWindow, minimizeWindow, maximizeWindow, focusWindow, activeZIndex } = useWindowManager();
     const constraintsRef = useRef(null);
 
-    const { id, title, content: ContentComponent, icon: Icon, isMinimized, isMaximized, zIndex } = window;
+    const { id, title, content: ContentComponent, icon: Icon, isMinimized, isMaximized, zIndex } = appWindow;
 
-    const [isMobile, setIsMobile] = React.useState(window.innerWidth < 768);
+    const [isMobile, setIsMobile] = React.useState(typeof window !== 'undefined' ? window.innerWidth < 768 : false);
 
     React.useEffect(() => {
         const handleResize = () => setIsMobile(window.innerWidth < 768);
